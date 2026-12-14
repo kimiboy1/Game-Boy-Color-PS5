@@ -2,7 +2,7 @@
 
 **Alpha** homebrew frontend + soft Game Boy / Game Boy Color core for jailbroken PlayStation 5 (SWRR / LuaC0re).
 
-Created by **kimi**.
+
 
 ---
 
